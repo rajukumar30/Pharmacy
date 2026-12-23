@@ -1,0 +1,38 @@
+@font-face{font-family:Mukta;font-weight:400;font-display:swap;src:url(../fonts/mukta-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Mukta;font-weight:700;font-display:swap;src:url(../fonts/mukta-latin-700-normal.woff2) format("woff2")}
+:root{--g:#077a4b;--gd:#04553a;--ink:#10251c;--soft:#52665c;--line:#d3e0d8}
+*{box-sizing:border-box;margin:0}[hidden]{display:none!important}
+body{font:400 17px/1.45 Mukta,sans-serif;color:var(--ink);background:#f3f7f5}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid #1c6fff;outline-offset:2px}
+h1{font-size:28px;line-height:1.2}h2{font-size:20px}
+.bar{background:var(--gd);color:#fff;position:sticky;top:0;z-index:5}
+.bar>div{max-width:1200px;margin:auto;display:flex;align-items:center;gap:4px;padding:0 10px;overflow-x:auto;scrollbar-width:none}
+.bar a,.bar button{color:#fff;text-decoration:none;padding:0 12px;min-height:54px;display:flex;align-items:center;gap:7px;background:none;border:0;white-space:nowrap}
+.bar a[aria-current]{font-weight:700;box-shadow:inset 0 -4px #ffc933}
+.bar b{background:#ffc933;color:var(--ink);border-radius:99px;min-width:24px;text-align:center;padding:0 7px;font-size:15px}.bar .r{margin-left:auto}
+main{max-width:1200px;margin:auto;padding:20px 14px 60px}
+.head{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:14px}
+.btn{min-height:46px;padding:0 18px;border-radius:10px;border:1.5px solid var(--g);background:#fff;color:var(--gd);font-weight:700;text-decoration:none;display:inline-flex;align-items:center}
+.btn.go{background:var(--g);color:#fff}.btn.no{border-color:#b3202b;color:#8c0f18}.btn:disabled{opacity:.5;cursor:default}
+.set{display:flex;flex-wrap:wrap;gap:8px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:14px}
+.cols{display:grid;gap:14px}
+.list{list-style:none;padding:0}
+.list a,.list button.it{display:grid;grid-template-columns:1fr auto;gap:2px 12px;width:100%;text-align:left;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:8px}
+.list small,.mute{color:var(--soft);font-size:15px}.list .end{text-align:right}
+.tag{display:inline-block;border-radius:6px;padding:1px 8px;font-size:15px;font-weight:700;background:#e6f4ec;color:var(--gd)}
+.tag.new{background:#ffc933;color:var(--ink)}.tag.rx{background:#ffe3e0;color:#8c0f18}
+label{display:block;font-weight:700;margin-top:12px}label.ck{display:flex;gap:9px;align-items:center;font-weight:400;min-height:44px}
+input:not([type=checkbox]):not([type=file]),select,textarea{width:100%;min-height:46px;padding:8px 12px;border:1.5px solid #83998d;border-radius:9px;background:#fff;font-weight:400}
+input[type=checkbox]{width:21px;height:21px;accent-color:var(--g)}
+.form{display:grid;gap:0 14px}
+.err{background:#ffe3e0;color:#8c0f18;border-radius:9px;padding:10px 13px;margin:10px 0;font-weight:700}.ok{background:#dff3e7;border-radius:9px;padding:10px 13px;margin:10px 0}.warn{background:#fff0c2;border-radius:9px;padding:10px 13px;margin:10px 0}
+.ln{display:grid;grid-template-columns:1fr 74px 88px;gap:10px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}
+.ln span:last-child{text-align:right}
+.rxs{display:grid;gap:10px;margin:10px 0}.rxs img{width:100%;border:1px solid var(--line);border-radius:9px;display:block}
+.tw{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);white-space:nowrap}td:first-child{white-space:normal;min-width:180px}.num{text-align:right}
+td button{background:none;border:0;color:var(--gd);font-weight:700;text-decoration:underline;min-height:40px;text-align:left;padding:0}
+.login{max-width:380px;margin:12vh auto}
+@media(min-width:820px){.cols{grid-template-columns:1.2fr 1fr;align-items:start}.form{grid-template-columns:1fr 1fr}.full{grid-column:1/-1}}
